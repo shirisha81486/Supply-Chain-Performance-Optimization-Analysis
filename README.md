@@ -159,3 +159,11 @@ For questions, suggestions or improvements, feel free to open an issue in this r
 ## Maintainer
 
 Created and maintained as part of my Data Analytics portfolio.
+
+---
+
+## Thank You for Visiting!
+
+Thanks for taking the time to explore this project! If you found it useful or interesting, feel free to ⭐ **star this repository** and share your feedback.
+
+Your support is appreciated!
