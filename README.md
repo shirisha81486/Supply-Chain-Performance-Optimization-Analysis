@@ -122,8 +122,9 @@ Supply-Chain-Performance-Optimization/
 │
 ├── SQL/
 │   ├── 01_Data_Exploration.sql
-│   ├── 02_KPI_Analysis.sql
-│   └── 03_Business_Analysis.sql
+│   ├── 02_Data_Quality_Assessment.sql
+│   ├── 03_KPI_Analysis.sql
+│   └── 04_Business_Analysis.sql
 │
 ├── Project_Report/
 │   └── Supply_Chain_Project_Report.pdf
